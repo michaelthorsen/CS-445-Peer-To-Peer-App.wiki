@@ -1,3 +1,4 @@
+
 Fri March 20th – GUI Layout/ some sort of connection/ping from one machine to the other
 
 Fri March 27th – Solidify connection/try to send messages between machines
